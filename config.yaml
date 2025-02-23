@@ -1,0 +1,32 @@
+mode: paper  # paper | live
+
+venue:
+  name: event-market
+  base_url: "https://api.example.com"
+  websocket_url: "wss://ws.example.com"
+
+bots:
+  count: 12
+  base_stake: 5.0
+  max_concurrent_events_per_bot: 1
+
+ladder:
+  multipliers: [1.0, 1.5, 2.0, 3.0]
+  max_win_streak: 3
+
+risk:
+  daily_notional_cap: 1400.0
+  max_open_per_bot: 40.0
+  hard_drawdown_limit: 300.0
+
+event_logic:
+  lookback_seconds: 120
+  min_prob: 0.25
+  max_prob: 0.80
+  stddev_threshold: 1.2
+  cooldown_seconds: 30
+
+logging:
+  level: "INFO"
+  json: false
+
